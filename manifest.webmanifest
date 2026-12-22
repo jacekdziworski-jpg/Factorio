@@ -1,0 +1,1 @@
+{"name": "Megafabryka Factorio", "short_name": "Factorio", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#25231c", "theme_color": "#25231c", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
